@@ -1,7 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
 import React, {useState} from "react";
-import {Button, createMuiTheme, Grid, MuiThemeProvider, Paper} from "@material-ui/core";
+import {Button, createTheme, Grid, MuiThemeProvider, Paper} from "@material-ui/core";
 import {
     MuiPickersUtilsProvider,
     KeyboardDatePicker,
@@ -10,7 +10,7 @@ import DateFnsUtils from '@date-io/date-fns';
 import {blue, lightBlue, lime, red} from "@material-ui/core/colors";
 import {getDate} from "date-fns";
 
-const defaultMaterialTheme = createMuiTheme({
+const defaultMaterialTheme = createTheme({
     TextField: {
         border: '1px solid blue'
     },
